@@ -1,10 +1,15 @@
-#' Add (Surplus and Gross) Domestic Product Data
+#' Add (Surplus and Gross) Domestic Product Data (DEPRECATED)
 #'
 #' @description
 #'
-#' \code{add_sdp_gdp()} allows you to add estimated GDP and "surplus"
-#' domestic product data from a 2020 analysis published in
-#' *International Studies Quarterly* by Anders, Fariss, and Markowitz.
+#' `r lifecycle::badge("deprecated")`
+#'
+#' \code{add_sdp_gdp()} allowed you to add estimated GDP and "surplus"
+#' domestic product data from a 2020 analysis published in *International
+#' Studies Quarterly* by Anders, Fariss, and Markowitz. The data that allow you
+#' to do this have since been updated and is now in \pkg{isard}.
+#' \code{add_sim_gdp_pop()} will allow users to add the kind of data provided
+#' by Anders et al. by way of their revised simulations.
 #'
 #'
 #' @return
@@ -69,6 +74,8 @@
 #'
 #'
 add_sdp_gdp <- function(data) {
+
+  .Deprecated("add_sim_gdp_pop", msg = "This function appears in the manuscript, but is deprecated as of version 1.2 and is slated for removal in the near future. Use add_sim_gdp_pop() instead and be mindful of any differences in the arguments.")
 
   if (length(attributes(data)$ps_data_type) > 0 && attributes(data)$ps_data_type %in% c('dyad_year', 'leader_dyad_year')) {
 

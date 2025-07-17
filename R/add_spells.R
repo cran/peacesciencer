@@ -47,7 +47,7 @@
 #' coding rules. If peace years are calculated at the "onset" of the event,
 #' it would list peace-years between the two countries from 1981 to 1988.
 #' I've never understood that to make sense, but still I've seen others insist
-#' this is the correct way to do it. \code{add_peace_years()} would force the
+#' this is the correct way to do it. [add_peace_years()] would force the
 #' calculation on the ongoing event, which I still maintain is correct.
 #' \code{add_spells()} will allow you to calculate on onsets, even if
 #' ongoing events are the default.
@@ -63,24 +63,29 @@
 #'
 #' @author Steven V. Miller
 #'
-#' @param data an applicable data frame (e.g. leader-year, dyad-year, state-year, as created in \pkg{peacesciencer})
-#' @param conflict_event_type type of event for which spells should be calculated, either "ongoing" or "onset".
-#' Default is "ongoing". If "ongoing", the spells are calculated on the presence of an ongoing event.
-#' If "onset", spells are calculated on the onset of a conflict event with successive zeros (if observed) calculated as "peace".
-#' See Details section for more.
-#' @param ongo If TRUE, successive 1s are considered ongoing events and treated as NA after the first 1. If FALSE, successive 1s
-#' are all treated as failures. Defaults to FALSE.
+#' @param data an applicable data frame (e.g. leader-year, dyad-year, state-year,
+#' as created in \pkg{peacesciencer})
+#' @param conflict_event_type type of event for which spells should be
+#' calculated, either "ongoing" or "onset". Default is "ongoing". If "ongoing",
+#' the spells are calculated on the presence of an ongoing event. If "onset",
+#' spells are calculated on the onset of a conflict event with successive zeros
+#' (if observed) calculated as "peace". See Details section for more.
+#' @param ongo If TRUE, successive 1s are considered ongoing events and treated
+#' as NA after the first 1. If FALSE, successive 1s are all treated as failures.
+#' Defaults to FALSE.
 #'
 #' @references
 #'
-#' Beger, Andreas, Daina Chiba, Daniel W. Hill, Jr, Nils W. Metternich, Shahryar Minhas and Michael D. Ward. 2018.
-#' ``\pkg{spduration}: Split-Population and Duration (Cure) Regression.'' \emph{R package version 0.17.1}.
+#' Beger, Andreas, Daina Chiba, Daniel W. Hill, Jr, Nils W. Metternich, Shahryar
+#' Minhas and Michael D. Ward. 2018. ``\pkg{spduration}: Split-Population and
+#' Duration (Cure) Regression.'' *R package version 0.17.1*.
 #'
-#' Beck, Nathaniel, Jonathan N. Katz, and Richard Tucker. 1998. "Taking Time Seriously: Time-Series-Cross-Section
-#' Analysis with a Binary Dependent Variable." \emph{American Journal of Political Science} 42(4): 1260--1288.
+#' Beck, Nathaniel, Jonathan N. Katz, and Richard Tucker. 1998. "Taking Time
+#' Seriously: Time-Series-Cross-Section Analysis with a Binary Dependent
+#' Variable." *American Journal of Political Science* 42(4): 1260--1288.
 #'
-#' Carter, David B. and Curtis S. Signorino. 2010. "Back to the Future: Modeling Time Dependence in Binary Data."
-#' \emph{Political Analysis} 18(3): 271--292.
+#' Carter, David B. and Curtis S. Signorino. 2010. "Back to the Future: Modeling
+#' Time Dependence in Binary Data." *Political Analysis* 18(3): 271--292.
 #'
 #' @examples
 #'
